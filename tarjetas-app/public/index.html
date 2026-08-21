@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Defensa de Tesis - Práctica</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- PANTALLA: Menú principal -->
+  <section id="screen-home" class="screen active">
+    <header class="app-header">
+      <h1>Práctica Defensa de Tesis</h1>
+      <p class="subtitle">Mi Tribu Montessori</p>
+    </header>
+    <div class="home-buttons">
+      <button class="btn btn-primary btn-big" id="btn-go-flashcards">📇 Modo Tarjetas</button>
+      <button class="btn btn-primary btn-big" id="btn-go-oral">🎤 Evaluación Oral</button>
+    </div>
+  </section>
+
+  <!-- PANTALLA: Configuración Flashcards -->
+  <section id="screen-flashcards-setup" class="screen">
+    <header class="app-header">
+      <button class="btn-back" data-target="screen-home">← Volver</button>
+      <h2>Modo Tarjetas</h2>
+    </header>
+    <div class="setup-form">
+      <label for="flashcards-bloque">Bloque temático</label>
+      <select id="flashcards-bloque"></select>
+      <button class="btn btn-primary btn-big" id="btn-start-flashcards">Comenzar</button>
+    </div>
+  </section>
+
+  <!-- PANTALLA: Flashcards -->
+  <section id="screen-flashcards" class="screen">
+    <header class="app-header">
+      <button class="btn-back" data-target="screen-flashcards-setup">← Salir</button>
+      <span id="flashcards-progress" class="progress-label"></span>
+    </header>
+    <div class="flashcard-wrap">
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard-inner">
+          <div class="flashcard-face flashcard-front">
+            <div class="flashcard-label">Pregunta</div>
+            <div class="flashcard-text" id="flashcard-question"></div>
+            <div class="flip-hint">Toca para ver la respuesta</div>
+          </div>
+          <div class="flashcard-face flashcard-back">
+            <div class="flashcard-label">Respuesta</div>
+            <div class="flashcard-text" id="flashcard-answer"></div>
+            <div class="flip-hint">Toca para volver</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="flashcard-nav">
+      <button class="btn btn-secondary" id="btn-prev-card">‹ Anterior</button>
+      <button class="btn btn-secondary" id="btn-next-card">Siguiente ›</button>
+    </div>
+  </section>
+
+  <!-- PANTALLA: Configuración Evaluación Oral -->
+  <section id="screen-oral-setup" class="screen">
+    <header class="app-header">
+      <button class="btn-back" data-target="screen-home">← Volver</button>
+      <h2>Evaluación Oral</h2>
+    </header>
+    <div class="setup-form">
+      <label for="oral-bloque">Bloque temático</label>
+      <select id="oral-bloque"></select>
+
+      <label for="oral-cantidad">Cantidad de preguntas</label>
+      <input type="number" id="oral-cantidad" min="1" value="10">
+
+      <button class="btn btn-primary btn-big" id="btn-start-oral">Comenzar evaluación</button>
+      <p class="hint-text" id="oral-setup-hint"></p>
+    </div>
+  </section>
+
+  <!-- PANTALLA: Pregunta oral -->
+  <section id="screen-oral-question" class="screen">
+    <header class="app-header">
+      <button class="btn-back" data-target="screen-oral-setup">← Salir</button>
+      <span id="oral-progress" class="progress-label"></span>
+    </header>
+    <div class="oral-question-wrap">
+      <div class="oral-question-text" id="oral-question-text"></div>
+
+      <div class="mic-status" id="mic-status"></div>
+
+      <div class="transcript-box">
+        <div class="transcript-label">Tu respuesta (transcripción):</div>
+        <div class="transcript-text" id="oral-transcript"></div>
+      </div>
+
+      <div class="oral-controls">
+        <button class="btn btn-record" id="btn-record">🎙️ Grabar respuesta</button>
+        <button class="btn btn-stop" id="btn-stop" disabled>⏹️ Detener grabación</button>
+      </div>
+
+      <button class="btn btn-primary btn-big" id="btn-next-question" disabled>Siguiente pregunta →</button>
+    </div>
+  </section>
+
+  <!-- PANTALLA: Resultados -->
+  <section id="screen-oral-results" class="screen">
+    <header class="app-header">
+      <h2>Resultados</h2>
+    </header>
+    <div class="results-summary" id="results-summary"></div>
+    <div class="results-list" id="results-list"></div>
+    <div class="results-actions">
+      <button class="btn btn-primary btn-big" id="btn-restart-oral">Nueva evaluación</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

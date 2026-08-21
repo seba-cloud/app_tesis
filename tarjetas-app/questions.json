@@ -1,0 +1,184 @@
+{
+  "bloques": [
+    {
+      "id": "contexto",
+      "nombre": "Contexto del Proyecto",
+      "preguntas": [
+        {
+          "id": "c1",
+          "pregunta": "¿Cuál es el objetivo general del proyecto de título?",
+          "respuesta": "Diseñar un modelo de gestión para la formalización y el crecimiento sostenible del jardín infantil Mi Tribu Montessori, para establecer las condiciones de viabilidad técnica y financiera que permitan al establecimiento transitar desde su operación actual hacia un modelo profesional y sostenible.",
+          "palabras_clave": ["modelo de gestión", "formalización", "crecimiento sostenible", "viabilidad técnica", "viabilidad financiera"]
+        },
+        {
+          "id": "c2",
+          "pregunta": "¿Cuál es la problemática central que aborda el proyecto en Mi Tribu Montessori?",
+          "respuesta": "El jardín tiene una propuesta educativa consolidada y valorada, pero opera con informalidad administrativa y financiera: no tiene procesos documentados, carece de herramientas de gestión financiera (presupuestos, flujo de caja, indicadores), y presenta alta centralización en la propietaria, lo que pone en riesgo su sostenibilidad.",
+          "palabras_clave": ["informalidad", "centralización", "propietaria", "gestión financiera", "sostenibilidad"]
+        },
+        {
+          "id": "c3",
+          "pregunta": "¿En qué comuna está ubicado el jardín y hace cuántos años funciona?",
+          "respuesta": "Está ubicado en la comuna de Casablanca y acaba de cumplir 5 años de funcionamiento (fundado a finales de 2019).",
+          "palabras_clave": ["Casablanca", "5 años", "2019"]
+        },
+        {
+          "id": "c4",
+          "pregunta": "¿Cuáles son los tres aportes o contribuciones del trabajo mencionados en la Introducción?",
+          "respuesta": "Primero, aporta al campo de gestión de microempresas educativas especializadas en neurodiversidad. Segundo, genera conocimiento aplicado sobre la ruta de formalización progresiva de un jardín infantil privado en Chile. Tercero, demuestra cómo estructurar procesos de gestión irradia valor hacia una comunidad concreta (trabajadores, alumnos y familias).",
+          "palabras_clave": ["neurodiversidad", "formalización progresiva", "comunidad", "microempresas educativas"]
+        },
+        {
+          "id": "c5",
+          "pregunta": "¿Cuáles son las principales limitaciones del proyecto declaradas por los autores?",
+          "respuesta": "El trabajo se restringe al diseño del modelo de gestión sin implementación práctica (horizonte de 12 semanas), no dispone de datos históricos auditados, se centra solo en gestión industrial y administrativa (sin modificar la metodología Montessori), y se basó en una sola reunión semanal de 2 horas con la propietaria (6 sesiones en total).",
+          "palabras_clave": ["sin implementación", "12 semanas", "sin modificar metodología Montessori", "6 sesiones"]
+        }
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "nombre": "Diagnóstico (Estado del Arte)",
+      "preguntas": [
+        {
+          "id": "d1",
+          "pregunta": "¿Qué resultado arrojó el Análisis FODA cuantitativo en sus cuatro dimensiones?",
+          "respuesta": "Fortalezas: 3,50/4,00 (propuesta de valor pedagógico e inclusión). Debilidades: 3,44/4,00 (gestión financiera y centralización). Oportunidades: 3,25/4,00 (condicionadas a formalización). Amenazas: 3,26/4,00 (manejables con intervención oportuna). La diferencia entre fortalezas y debilidades es de apenas 0,06 puntos.",
+          "palabras_clave": ["3,50", "3,44", "fortalezas", "debilidades", "0,06 puntos"]
+        },
+        {
+          "id": "d2",
+          "pregunta": "¿Qué herramientas de ingeniería se aplicaron en el Capítulo II para el diagnóstico?",
+          "respuesta": "Matriz SIPOC, Análisis FODA cuantitativo, Análisis PESTEL y Benchmarking del mercado educativo en Casablanca. Finaliza con el análisis del flujo de caja actual y el punto de equilibrio operacional.",
+          "palabras_clave": ["SIPOC", "FODA", "PESTEL", "Benchmarking", "flujo de caja"]
+        },
+        {
+          "id": "d3",
+          "pregunta": "¿Cuál es la situación actual de ocupación y capacidad del jardín?",
+          "respuesta": "Atiende a 41 estudiantes, lo que representa un 82% de ocupación, con capacidad para hasta 50 alumnos. El ingreso promedio mensual por alumno es de $183.000.",
+          "palabras_clave": ["41 estudiantes", "82%", "50 alumnos", "183.000"]
+        },
+        {
+          "id": "d4",
+          "pregunta": "¿Qué muestra el análisis de punto de equilibrio actual del jardín?",
+          "respuesta": "El jardín opera bajo el punto de equilibrio: tiene 41 alumnos versus 46 necesarios, y un precio promedio de mensualidad de $183.000 versus $208.000 requerido para equilibrar ingresos y costos.",
+          "palabras_clave": ["punto de equilibrio", "46 alumnos", "208.000", "déficit"]
+        },
+        {
+          "id": "d5",
+          "pregunta": "¿Qué posición competitiva tiene Mi Tribu Montessori según el benchmarking de Casablanca?",
+          "respuesta": "Concentra el 3,8% de la matrícula comunal total y el 11,4% del segmento con cobro. Es uno de los tres establecimientos sin Reconocimiento Oficial del MINEDUC, y es el único establecimiento alternativo que opera sala cuna en la comuna.",
+          "palabras_clave": ["11,4%", "sin reconocimiento oficial", "sala cuna", "3,8%"]
+        }
+      ]
+    },
+    {
+      "id": "ingenieria",
+      "nombre": "Ingeniería del Proyecto",
+      "preguntas": [
+        {
+          "id": "i1",
+          "pregunta": "¿En qué tres categorías se clasifican los procesos en el mapa de procesos diseñado?",
+          "respuesta": "Procesos Estratégicos (PE), Procesos Misionales (PM) y Procesos de Soporte (PS). Los estratégicos se orientan a dirección y planificación; los misionales a la atención pedagógica; los de soporte entregan recursos humanos, financieros, tecnológicos y operacionales.",
+          "palabras_clave": ["estratégicos", "misionales", "soporte", "PE", "PM", "PS"]
+        },
+        {
+          "id": "i2",
+          "pregunta": "¿Por qué la Gestión Financiera (PS-01) fue el primer proceso priorizado para intervenir?",
+          "respuesta": "Porque obtuvo la valorización más alta en la matriz de decisión, con 12 puntos, destacando su importancia en impacto dentro de la organización y su factibilidad de aplicación con la estructura y recursos actuales.",
+          "palabras_clave": ["matriz de decisión", "12 puntos", "impacto", "factibilidad"]
+        },
+        {
+          "id": "i3",
+          "pregunta": "¿En qué cinco subsistemas se estructura el mapa de procesos financieros propuesto?",
+          "respuesta": "Gestión de ingresos, gestión de egresos, tesorería y liquidez, obligaciones legales y tributarias, y reportes y control de gestión.",
+          "palabras_clave": ["gestión de ingresos", "gestión de egresos", "tesorería", "obligaciones tributarias", "reportes"]
+        },
+        {
+          "id": "i4",
+          "pregunta": "¿Cuál es el indicador central para controlar la gestión de ingresos por mensualidad?",
+          "respuesta": "La tasa de cobranza efectiva (TCE), calculada como el cociente entre los montos efectivamente recaudados y los montos facturados en cada período. Junto con el índice de ocupación, determina el ingreso operacional real.",
+          "palabras_clave": ["tasa de cobranza efectiva", "TCE", "recaudado", "facturado"]
+        },
+        {
+          "id": "i5",
+          "pregunta": "¿Qué mostró el análisis de Pareto sobre los subprocesos financieros?",
+          "respuesta": "Los cinco subprocesos de mayor impacto (registro de ingresos por mensualidades, proyección de flujo de caja, control de morosidad, gestión de remuneraciones y planificación de reserva estacional) concentran el 81% del impacto financiero total.",
+          "palabras_clave": ["Pareto", "81%", "morosidad", "reserva estacional", "flujo de caja"]
+        }
+      ]
+    },
+    {
+      "id": "financiera",
+      "nombre": "Evaluación Financiera",
+      "preguntas": [
+        {
+          "id": "f1",
+          "pregunta": "¿Qué estructura de financiamiento tiene el proyecto de infraestructura propia y a qué tasa?",
+          "respuesta": "Estructura de apalancamiento 100% deuda: crédito hipotecario comercial en UF a tasa fija de 4,5% anual a 15 años, sin aporte de capital propio.",
+          "palabras_clave": ["100% deuda", "crédito hipotecario", "4,5%", "15 años", "sin aporte propio"]
+        },
+        {
+          "id": "f2",
+          "pregunta": "¿Qué modelo se usó para calcular la tasa de descuento y cuál fue el resultado?",
+          "respuesta": "Se usó el modelo CAPM, con tasa libre de riesgo (bono soberano a 10 años) de 5,53%, beta no apalancado del sector educación de 0,58 (Damodaran) y premio por riesgo de mercado de 5,3%. La tasa de descuento resultante fue 8,6%.",
+          "palabras_clave": ["CAPM", "5,53%", "beta 0,58", "Damodaran", "8,6%"]
+        },
+        {
+          "id": "f3",
+          "pregunta": "¿Por qué se utilizó CAPM en vez de WACC como tasa de descuento?",
+          "respuesta": "Porque la tasa hipotecaria representa el costo de financiar la inversión, mientras que la tasa CAPM representa la rentabilidad mínima que el proyecto debe generar para compensar el riesgo asumido por la organización, independiente de la estructura de financiamiento.",
+          "palabras_clave": ["costo de financiar", "rentabilidad mínima", "riesgo", "independiente del financiamiento"]
+        },
+        {
+          "id": "f4",
+          "pregunta": "¿Cuál fue el VAN y la TIR del proyecto con infraestructura propia en el escenario base (85% ocupación)?",
+          "respuesta": "VAN = –$480.644M, TIR = –4%, descontado a la tasa de 8,6%. El proyecto no recupera la inversión dentro del horizonte de 15 años bajo los supuestos del escenario base.",
+          "palabras_clave": ["480.644", "-4%", "8,6%", "no recupera la inversión"]
+        },
+        {
+          "id": "f5",
+          "pregunta": "¿Qué concluye el análisis de sensibilidad frente a la tasa de interés (3% a 6%)?",
+          "respuesta": "El VAN permanece negativo incluso bajo una tasa de descuento relativamente baja (3%, con VAN de –$437.087M), lo que sugiere que las limitaciones de rentabilidad están principalmente en los flujos generados por el proyecto y no en el costo del capital.",
+          "palabras_clave": ["VAN negativo", "3%", "437.087", "flujos del proyecto", "no en el costo del capital"]
+        }
+      ]
+    },
+    {
+      "id": "implementacion",
+      "nombre": "Implementación y Sustentabilidad",
+      "preguntas": [
+        {
+          "id": "im1",
+          "pregunta": "¿Qué mide el Cuadro de Mando Integral (Balanced Scorecard) aplicado en el diagnóstico?",
+          "respuesta": "El Balanced Scorecard de Kaplan y Norton traduce la visión de la organización en objetivos e indicadores medibles distribuidos en cuatro perspectivas: financiera, clientes, procesos internos y aprendizaje/crecimiento.",
+          "palabras_clave": ["Kaplan y Norton", "financiera", "clientes", "procesos internos", "aprendizaje"]
+        },
+        {
+          "id": "im2",
+          "pregunta": "¿Cuál es el requisito legal indispensable para que el jardín pueda postular al Reconocimiento Oficial del MINEDUC?",
+          "respuesta": "El sostenedor debe ser una persona jurídica sin fines de lucro. Por eso el jardín debe transformarse desde su figura actual de EIRL hacia una fundación sin fines de lucro.",
+          "palabras_clave": ["sin fines de lucro", "EIRL", "fundación", "sostenedor"]
+        },
+        {
+          "id": "im3",
+          "pregunta": "¿En qué tres etapas se estructura el proceso de formalización según la hoja de ruta?",
+          "respuesta": "Primera etapa (años 1-2): transformación jurídica y financiamiento. Segunda etapa (años 2-3): habilitación e instalación del inmueble. Tercera etapa (año 4 en adelante): operación y reconocimiento, con inicio de subvención parvularia.",
+          "palabras_clave": ["transformación jurídica", "habilitación", "operación y reconocimiento", "año 4"]
+        },
+        {
+          "id": "im4",
+          "pregunta": "¿Qué porcentaje de las funciones actuales de la propietaria libera el modelo de gestión propuesto?",
+          "respuesta": "El modelo libera entre el 76% y el 82% de las funciones que actualmente recaen en la propietaria, reteniendo solo las de carácter estratégico, y reduce la carga administrativa del equipo en cerca de 600 horas anuales.",
+          "palabras_clave": ["76%", "82%", "centralización", "600 horas"]
+        },
+        {
+          "id": "im5",
+          "pregunta": "¿Cuál es la conclusión principal del estudio respecto a la infraestructura propia como estrategia de crecimiento?",
+          "respuesta": "El crecimiento sostenible del jardín depende menos de la incorporación inmediata de nuevos activos físicos y más de la capacidad de desarrollar una estructura de gestión. La ejecución del proyecto de infraestructura no es aconsejable mientras no se consoliden antes la gestión organizacional, el fortalecimiento financiero y el avance de la formalización.",
+          "palabras_clave": ["no es aconsejable", "consolidar gestión", "fortalecimiento financiero", "formalización primero"]
+        }
+      ]
+    }
+  ]
+}
