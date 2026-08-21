@@ -114,9 +114,15 @@
   // ---------- Modo Evaluación Oral: setup ----------
   const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 
+  function unsupportedSpeechMessage() {
+    if (!window.isSecureContext) {
+      return 'El reconocimiento de voz requiere un origen "seguro" (HTTPS o localhost). Estás accediendo por HTTP a una IP de red, así que el navegador bloquea el micrófono. Para habilitarlo en Chrome: ve a chrome://flags/#unsafely-treat-insecure-origin-as-secure, agrega esta URL exacta, actívalo y reinicia Chrome. Alternativa: usa un túnel HTTPS (ej. ngrok).';
+    }
+    return 'Tu navegador no soporta reconocimiento de voz (Web Speech API). Prueba con Chrome.';
+  }
+
   if (!SpeechRecognitionCtor) {
-    document.getElementById('oral-setup-hint').textContent =
-      'Tu navegador no soporta reconocimiento de voz (Web Speech API). Prueba con Chrome.';
+    document.getElementById('oral-setup-hint').textContent = unsupportedSpeechMessage();
   }
 
   document.getElementById('btn-start-oral').addEventListener('click', () => {
@@ -162,7 +168,7 @@
 
   function startRecording() {
     if (!SpeechRecognitionCtor) {
-      setMicStatus('Reconocimiento de voz no disponible en este navegador.', 'error');
+      setMicStatus(unsupportedSpeechMessage(), 'error');
       return;
     }
 
