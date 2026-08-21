@@ -5,7 +5,6 @@ const os = require('os');
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
-const QUESTIONS_PATH = path.join(__dirname, 'questions.json');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -32,11 +31,6 @@ function sendFile(res, filePath) {
 
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent(req.url.split('?')[0]);
-
-  if (urlPath === '/questions.json') {
-    sendFile(res, QUESTIONS_PATH);
-    return;
-  }
 
   let filePath = urlPath === '/' ? '/index.html' : urlPath;
   filePath = path.normalize(filePath).replace(/^(\.\.[/\\])+/, '');

@@ -29,7 +29,7 @@
 
   // ---------- Carga de datos ----------
   async function loadQuestions() {
-    const res = await fetch('/questions.json');
+    const res = await fetch('questions.json');
     questionBank = await res.json();
     populateBloqueSelect(document.getElementById('flashcards-bloque'));
     populateBloqueSelect(document.getElementById('oral-bloque'));
